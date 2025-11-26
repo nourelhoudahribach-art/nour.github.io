@@ -1,0 +1,76 @@
+/* Style général */
+body {
+    background-color: #fcfcea;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+#page {
+    width: 800px;
+    margin: 20px auto;
+    background-color: #fcfcea;
+    border: 1px solid #c7ccbd;
+    padding: 20px;
+} 
+/* En-tête */
+header {
+    background-color: #b71236;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 4px solid #c7ccbd;
+}
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+/* Sections */
+section {
+    margin: 20px 0;
+    border-bottom: 2px solid #b71236;
+    padding-bottom: 15px;
+}
+h2 {
+    color: #0f0e0e;
+    margin-top: 0;
+}
+/* Images et figures */
+figure {
+    text-align: center;
+    margin: 10px auto;
+}
+figure img {
+    width: 300px;
+    border: 1px solid #c7ccbd;
+    padding: 4px;
+    background-color: white;
+}
+figcaption {
+    font-size: 0.8em;
+    color: #555;
+}
+/* Liste */
+ul {
+    list-style-type: square;
+    margin-left: 30px;
+}
+/* Citation */
+blockquote {
+    font-style: italic;
+    color: #555;
+    margin-left: 20px;
+}
+.auteur {
+    text-align: right;
+    font-weight: bold;
+    margin-right: 20px;
+}
+/* Pied de page */
+footer {
+    border-top: 2px solid #c7ccbd;
+    text-align: center;
+    font-size: 0.9em;
+    padding: 10px;
+    color: #555;
+}
